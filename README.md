@@ -43,10 +43,13 @@ I build LLM products, and the APIs, databases and screens that make them useful.
   <img src="assets/tools/cloudflare-pages.svg" alt="Cloudflare Pages" width="92">
 </p>
 
-## What my projects are written in
+## My GitHub in numbers
 
 <p align="center">
+  <img src="assets/stats/activity.svg" alt="My contributions in the last 12 months" width="790">
   <img src="assets/stats/languages.svg" alt="Languages in my projects" width="390">
+  <img src="assets/stats/weekdays.svg" alt="My contributions by weekday" width="390">
+  <img src="assets/stats/streak.svg" alt="Total contributions and streaks" width="790">
 </p>
 
 ## Try something I built
